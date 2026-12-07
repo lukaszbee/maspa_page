@@ -1,0 +1,25 @@
+# MASPA – Odnowa Biologiczna (Gliwice)
+# Open access for search engines and AI assistants / agents
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://maspaodnowabiologiczna.com/sitemap.xml

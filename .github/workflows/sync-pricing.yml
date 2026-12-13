@@ -67,10 +67,13 @@ jobs:
           git commit -m "chore(cennik): aktualizacja z Google Sheets [skip ci]"
           git push origin HEAD:${{ github.ref_name }}
 
+      - name: Przygotuj nazwę artefaktu
+        run: echo "ARTIFACT_NAME=site-preview-${GITHUB_REF_NAME//\//-}" >> "$GITHUB_ENV"
+
       - name: Udostępnij paczkę podglądu (site-preview)
         uses: actions/upload-artifact@v4
         with:
-          name: site-preview-${{ github.ref_name }}
+          name: ${{ env.ARTIFACT_NAME }}
           path: |
             index.html
             assets/

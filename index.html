@@ -41,11 +41,15 @@
 
   <!-- Structured Data (JSON-LD @graph) for Google Search & AI Agents -->
   <script type="application/ld+json">
+  
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["HealthAndBeautyBusiness", "DaySpa"],
+        "@type": [
+          "HealthAndBeautyBusiness",
+          "DaySpa"
+        ],
         "@id": "https://maspaodnowabiologiczna.com/#organization",
         "name": "MASPA – Odnowa Biologiczna",
         "alternateName": "Gabinet Odnowy Biologicznej MASPA Gliwice",
@@ -57,9 +61,12 @@
           "https://maspaodnowabiologiczna.com/assets/img/04-kosmetyka-twarzy-1.jpg"
         ],
         "description": "Gabinet odnowy biologicznej w Gliwicach łączący fizjoterapię i masaże lecznicze z kosmetologią twarzy (Thalgo, Purles), zabiegami SPA na ciało, pakietami dla dwojga, depilacją laserową LightSheer DESIRE oraz szkoleniami zawodowymi MASPA Akademia.",
-        "telephone": ["+48511768410", "+48501227405"],
+        "telephone": [
+          "+48511768410",
+          "+48501227405"
+        ],
         "email": "maspa@op.pl",
-        "priceRange": "20 PLN - 700 PLN",
+        "priceRange": "25 PLN - 750 PLN",
         "currenciesAccepted": "PLN",
         "address": {
           "@type": "PostalAddress",
@@ -70,19 +77,37 @@
           "addressCountry": "PL"
         },
         "areaServed": [
-          { "@type": "City", "name": "Gliwice" },
-          { "@type": "AdministrativeArea", "name": "Województwo śląskie" }
+          {
+            "@type": "City",
+            "name": "Gliwice"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Województwo śląskie"
+          }
         ],
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
             "opens": "10:00",
             "closes": "13:00"
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
             "opens": "14:00",
             "closes": "19:00"
           },
@@ -119,45 +144,138 @@
               "itemListElement": [
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Masaż klasyczny, izometryczny, limfatyczny lub bańką chińską (30 min)" },
-                  "price": "100",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Masaż pleców 30 min"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "100"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Masaż klasyczny, izometryczny, limfatyczny lub bańką chińską (60 min)" },
-                  "price": "180",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Masaż ciała 60 min"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "190"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Masaż gorącymi kamieniami" },
-                  "price": "200",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Peeling ciała 30 min"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "120"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Masaż na 4 ręce" },
-                  "price": "300",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Masaż ciała na peelingu"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Arosha bandaże modelujące + presoterapia" },
-                  "price": "240",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Masaż gorącymi kamieniami"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Endermologia / Velashape" },
-                  "price": "140",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Coffee spa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "210"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Mama SPA – zabieg dla kobiet w ciąży" },
-                  "price": "180",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Owocowe spa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "210"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Czekoladowe spa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "260"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Algi thalgo"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "220"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Bandaże arosha + presoterapia"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "240"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Thalgo slimming shape&correct"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "220"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Endermologia velashape"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "140"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Lipoliza iniekcyjna"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "210"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Presoterapia"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "60"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Refleksologia stóp 45 min"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "130"
                 }
               ]
             },
@@ -167,27 +285,39 @@
               "itemListElement": [
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "SPA dla dwojga – Relaks (2 osoby)" },
-                  "price": "350",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SPA dla dwojga – Od stóp do głów (2 osoby)"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "370"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "SPA dla dwojga – Kompleks (2 osoby)" },
-                  "price": "370",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SPA dla dwojga – Relaks (2 osoby)"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "350"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "SPA dla dwojga – Od stóp do głów (2 osoby)" },
-                  "price": "370",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SPA dla dwojga – Day SPA (2 osoby)"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "640"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "SPA dla dwojga – Day SPA (2 osoby)" },
-                  "price": "640",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SPA dla dwojga – LUX day SPA (2 osoby)"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "750"
                 }
               ]
             },
@@ -197,45 +327,669 @@
               "itemListElement": [
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Zabiegi pielęgnacyjne Purles i Rytuały Thalgo" },
-                  "price": "180",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Masaż twarzy 30 min"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "100"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Oczyszczanie wodorowe z infuzją tlenową" },
-                  "price": "210",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Endermologia twarzy 30 min"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "100"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Mezoterapia mikroigłowa Dermapen" },
-                  "price": "220",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg ekspresowy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "125"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Mezoterapia igłowa MesoGun (twarz, szyja, dekolt)" },
-                  "price": "260",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg pielęgnacyjny twarz, szyja, dekolt"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg regeneracyjno odmładzający z czynnikiem wzrostu EGF Purles"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "215"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg regeneracyjno odmładzający z czynnikiem wzrostu EGF z mezoterapią mikroigłową"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "230"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg liftingujący z maską gipsową Purles"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "230"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg z zastosowaniem kwasów Purles"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg bankietowy Glass&Glow"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "220"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg na twarz z endermologią"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mezoterapia mikroigłowa i nanoigłowa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "220"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mezoterapia igłowa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "260"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Presoterapia okolicy oczu"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "60"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg bb glow - rozświetlający, niwelujący przebarwienia"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "220"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Oczyszczanie wodorowe"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "210"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Algi thalgo"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "210"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Osocze bogatopłytkowe"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "700"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mezoterapia igłowa skóry głowy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "180"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Młodzieżowe oczyszczanie wodorowe"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "150"
                 }
               ]
             },
             {
               "@type": "OfferCatalog",
-              "name": "Depilacja laserowa LightSheer DESIRE",
+              "name": "Pielęgnacja dłoni i stóp",
               "itemListElement": [
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Depilacja laserowa – pachy lub linia bikini" },
-                  "price": "150",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manicure"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "100"
                 },
                 {
                   "@type": "Offer",
-                  "itemOffered": { "@type": "Service", "name": "Depilacja laserowa – całe nogi" },
-                  "price": "400",
-                  "priceCurrency": "PLN"
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manicure z malowaniem"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "110"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Manicure japoński"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "110"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zabieg parafinowy dłoni"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "50"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Małowanie lakierem hybrydowym - stopy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "100"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pedicure spa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "120"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pedicure z malowaniem"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "130"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pedicure z hybrydą"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Stylizacja rzęs i brwi",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Regulacja brwi"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "25"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Henna brwi + regulacja"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "55"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Henna rzęs"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "45"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Henna brwi i rzęs + regulacja"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "65"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Farbka na brwi + regulacja"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "55"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Przedłużanie rzęs metodą 1:1"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "150"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Uzupełnienie rzęs po 3 tygodniach"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "115"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Laminacja rzęs + farbka"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "120"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Henna pudrowa brwi z geometrią"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "95"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Laminacja brwi + farbka"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "120"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Laminacja brwi i rzęs + farbka"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "220"
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Makijaż permanentny",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Brwi metodą microblading"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "700"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Brwi metodą ombre/pudrową"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "700"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Oczy - kreska górna"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "400"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Oczy - kreska dolna"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Oczy - kreska górna i dolna"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "500"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Usta"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "700"
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Depilacja laserowa – LightSheer DESIRE (Lumenis)",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pachy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "150"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Linia bikini"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "150"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Bikini głębokie"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Wąsik"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "100"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Broda"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "150"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Szyja"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Łydki"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "250"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Uda"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "250"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Całe nogi"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "400"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Plecy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "350"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Klatka piersiowa"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "250"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Brzuch"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Ramiona"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Przedramiona"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pośladki"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "250"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pachy + bikini głębokie"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "300"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Wąsik + broda"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "200"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Całe nogi + bikini głębokie + pachy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "600"
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Depilacja woskiem",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pachy"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "70"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Bikini"
+                  },
+                  "priceCurrency": "PLN",
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "minPrice": "70",
+                    "maxPrice": "150",
+                    "priceCurrency": "PLN"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Nogi"
+                  },
+                  "priceCurrency": "PLN",
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "minPrice": "70",
+                    "maxPrice": "150",
+                    "priceCurrency": "PLN"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Ręce"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "70"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Wąsik"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "25"
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Twarz"
+                  },
+                  "priceCurrency": "PLN",
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "minPrice": "30",
+                    "maxPrice": "55",
+                    "priceCurrency": "PLN"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Regulacja brwi"
+                  },
+                  "priceCurrency": "PLN",
+                  "price": "25"
                 }
               ]
             }
@@ -246,7 +1000,9 @@
         "@type": "EducationalOrganization",
         "@id": "https://maspaodnowabiologiczna.com/#akademia",
         "name": "MASPA Akademia – Placówka Kształcenia Ustawicznego w Gliwicach",
-        "parentOrganization": { "@id": "https://maspaodnowabiologiczna.com/#organization" },
+        "parentOrganization": {
+          "@id": "https://maspaodnowabiologiczna.com/#organization"
+        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "ul. Jana Pawła II 16",
@@ -261,26 +1017,50 @@
             {
               "@type": "Course",
               "name": "Masaż ciała i pleców – techniki mieszane (1h teorii + 6h praktyki)",
-              "provider": { "@id": "https://maspaodnowabiologiczna.com/#akademia" },
-              "offers": { "@type": "Offer", "price": "700", "priceCurrency": "PLN" }
+              "provider": {
+                "@id": "https://maspaodnowabiologiczna.com/#akademia"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "700",
+                "priceCurrency": "PLN"
+              }
             },
             {
               "@type": "Course",
               "name": "Masaż gorącymi kamieniami",
-              "provider": { "@id": "https://maspaodnowabiologiczna.com/#akademia" },
-              "offers": { "@type": "Offer", "price": "500", "priceCurrency": "PLN" }
+              "provider": {
+                "@id": "https://maspaodnowabiologiczna.com/#akademia"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "500",
+                "priceCurrency": "PLN"
+              }
             },
             {
               "@type": "Course",
               "name": "Mezoterapia mikroigłowa i BB Glow (początkujący)",
-              "provider": { "@id": "https://maspaodnowabiologiczna.com/#akademia" },
-              "offers": { "@type": "Offer", "price": "600", "priceCurrency": "PLN" }
+              "provider": {
+                "@id": "https://maspaodnowabiologiczna.com/#akademia"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "600",
+                "priceCurrency": "PLN"
+              }
             },
             {
               "@type": "Course",
               "name": "Henna pudrowa i architektura brwi (Mayamy)",
-              "provider": { "@id": "https://maspaodnowabiologiczna.com/#akademia" },
-              "offers": { "@type": "Offer", "price": "600", "priceCurrency": "PLN" }
+              "provider": {
+                "@id": "https://maspaodnowabiologiczna.com/#akademia"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "600",
+                "priceCurrency": "PLN"
+              }
             }
           ]
         }
@@ -288,40 +1068,55 @@
       {
         "@type": "Product",
         "name": "Krem ze śluzem ślimaka 40,07% Snailmed (50 ml)",
-        "brand": { "@type": "Brand", "name": "Snailmed" },
+        "brand": {
+          "@type": "Brand",
+          "name": "Snailmed"
+        },
         "image": "https://maspaodnowabiologiczna.com/assets/img/krem-50ml_w40.jpg",
         "offers": {
           "@type": "Offer",
           "price": "349",
           "priceCurrency": "PLN",
           "availability": "https://schema.org/InStoreOnly",
-          "seller": { "@id": "https://maspaodnowabiologiczna.com/#organization" }
+          "seller": {
+            "@id": "https://maspaodnowabiologiczna.com/#organization"
+          }
         }
       },
       {
         "@type": "Product",
         "name": "Serum z czystym śluzem ślimaka 58,5% Snailmed (4x8 ml)",
-        "brand": { "@type": "Brand", "name": "Snailmed" },
+        "brand": {
+          "@type": "Brand",
+          "name": "Snailmed"
+        },
         "image": "https://maspaodnowabiologiczna.com/assets/img/serum-4x8ml-i-opakowanie_w87-5.jpg",
         "offers": {
           "@type": "Offer",
           "price": "349",
           "priceCurrency": "PLN",
           "availability": "https://schema.org/InStoreOnly",
-          "seller": { "@id": "https://maspaodnowabiologiczna.com/#organization" }
+          "seller": {
+            "@id": "https://maspaodnowabiologiczna.com/#organization"
+          }
         }
       },
       {
         "@type": "Product",
         "name": "Serum przeciwtrądzikowe Snailmed ze śluzem ślimaka, totarolem i kwasem hialuronowym (4x8 ml)",
-        "brand": { "@type": "Brand", "name": "Snailmed" },
+        "brand": {
+          "@type": "Brand",
+          "name": "Snailmed"
+        },
         "image": "https://maspaodnowabiologiczna.com/assets/img/serum-do-skory-tradzikowej-4x8ml-i-opakowanie_w87-5.jpg",
         "offers": {
           "@type": "Offer",
           "price": "399",
           "priceCurrency": "PLN",
           "availability": "https://schema.org/InStoreOnly",
-          "seller": { "@id": "https://maspaodnowabiologiczna.com/#organization" }
+          "seller": {
+            "@id": "https://maspaodnowabiologiczna.com/#organization"
+          }
         }
       },
       {
@@ -371,6 +1166,7 @@
       }
     ]
   }
+  
   </script>
 </head>
 <body>
@@ -686,22 +1482,19 @@
             <ul class="price-list">
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Masaż klasyczny, izometryczny, limfatyczny lub bańką chińską</span>
-                  <span class="price-detail">Dobór techniki po konsultacji fizjoterapeuty • 30 min / 60 min</span>
+                  <span class="price-name">Masaż pleców 30 min</span>
                 </div>
-                <span class="price-val">100 zł / 180 zł</span>
+                <span class="price-val">100 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Masaż „MASPOWY”</span>
-                  <span class="price-detail">Suchy peeling + masaż pleców + masaż bańką chińską + masaż lodem</span>
+                  <span class="price-name">Masaż ciała 60 min</span>
                 </div>
                 <span class="price-val">190 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Peeling ciała</span>
-                  <span class="price-detail">Solny, kremowy, algowy lub cukrowy – dobrany do kondycji skóry • 30 min</span>
+                  <span class="price-name">Peeling ciała 30 min</span>
                 </div>
                 <span class="price-val">120 zł</span>
               </li>
@@ -709,69 +1502,62 @@
                 <div class="price-info">
                   <span class="price-name">Masaż ciała na peelingu</span>
                 </div>
-                <span class="price-val">190 zł</span>
+                <span class="price-val">200 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Masaż gorącymi kamieniami bazaltowymi</span>
-                  <span class="price-detail">Masaż ciała: 200 zł • Masaż ciała + stóp + twarzy: 300 zł</span>
-                </div>
-                <span class="price-val">200 zł / 300 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Masaż na 4 ręce</span>
-                </div>
-                <span class="price-val">300 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Coffee SPA</span>
-                  <span class="price-detail">Ujędrniający zabieg z kofeiną: peeling + masaż ciała + maska • 90 min</span>
+                  <span class="price-name">Masaż gorącymi kamieniami</span>
                 </div>
                 <span class="price-val">200 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Owocowe SPA</span>
-                  <span class="price-detail">Peeling + masaż ciała + maska • 90 min</span>
+                  <span class="price-name">Coffee spa</span>
+                  <span class="price-detail">Peeling + masaż + maska</span>
                 </div>
-                <span class="price-val">200 zł</span>
+                <span class="price-val">210 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Czekoladowe SPA</span>
-                  <span class="price-detail">Peeling + masaż ciała + maska na 100% czekoladzie • 90 min</span>
+                  <span class="price-name">Owocowe spa</span>
+                  <span class="price-detail">Peeling + masaż + maska</span>
+                </div>
+                <span class="price-val">210 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Czekoladowe spa</span>
+                  <span class="price-detail">Peeling + masaż + maska ze 100% czekolady</span>
                 </div>
                 <span class="price-val">260 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Arosha bandaże modelujące + presoterapia</span>
-                  <span class="price-detail">Wyszczuplające, napinające i drenujące (Arosha Body solo: 200 zł; seria 8 zabiegów: 1500 zł)</span>
+                  <span class="price-name">Algi thalgo</span>
+                  <span class="price-detail">Peeling + masaz limfatyczny + maska za 100% mikronizowanych alg</span>
+                </div>
+                <span class="price-val">220 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Bandaże arosha + presoterapia</span>
+                  <span class="price-detail">Bandaże dopasowane indywidualnie</span>
                 </div>
                 <span class="price-val">240 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Algi Thalgo (okład ze 100% mikronizowanych alg)</span>
-                  <span class="price-detail">Masaż limfatyczny + peeling + maska algowa + masaż relaksacyjny • 120 min</span>
+                  <span class="price-name">Thalgo slimming shape&amp;correct</span>
+                  <span class="price-detail">Peeling + masaż izometryczny, wyszczuplający + maska</span>
                 </div>
                 <span class="price-val">220 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Thalgo Slimming Shape &amp; Correct</span>
-                  <span class="price-detail">Intensywnie wyszczuplający, modelujący i antycellulitowy (peeling + 2 maski + masaż)</span>
+                  <span class="price-name">Endermologia velashape</span>
+                  <span class="price-detail">Masaż rolującp-zasysyający, fala radiowa, podczerwień</span>
                 </div>
-                <span class="price-val">220 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Endermologia / Velashape</span>
-                  <span class="price-detail">Masaż rolująco-zasysający + fala radiowa RF + podczerwień (45 min: 140 zł; z lipokawitacją 60 min: 170 zł)</span>
-                </div>
-                <span class="price-val">140 zł / 170 zł</span>
+                <span class="price-val">140 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
@@ -782,49 +1568,14 @@
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Kriolipoliza</span>
-                  <span class="price-detail">Modelowanie i wyszczuplanie sylwetki przez zamrażanie</span>
+                  <span class="price-name">Presoterapia</span>
+                  <span class="price-detail">Mechniczny drenaż limfatyczny • 30 min</span>
                 </div>
-                <span class="price-val">od 200 zł</span>
+                <span class="price-val">60 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Laser VariLite</span>
-                  <span class="price-detail">Zamykanie naczynek, likwidacja przebarwień</span>
-                </div>
-                <span class="price-val">od 200 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Mama SPA</span>
-                  <span class="price-detail">Bezpieczny zabieg dla kobiet w ciąży i karmiących</span>
-                </div>
-                <span class="price-val">180 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Kinesiotaping</span>
-                </div>
-                <span class="price-val">od 30 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Pressoterapia (drenaż limfatyczny)</span>
-                  <span class="price-detail">Wspiera przepływ limfy, zmniejsza obrzęki i uczucie ciężkości nóg • 30 min / 60 min</span>
-                </div>
-                <span class="price-val">60 zł / 120 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Elektrostymulacja mięśni</span>
-                  <span class="price-detail">Bezbolesne modelowanie i ujędrnianie (40 min odpowiada ok. 2–3 h treningu fitness) • 30 min / 60 min</span>
-                </div>
-                <span class="price-val">60 zł / 120 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Refleksologia stóp</span>
-                  <span class="price-detail">60 min</span>
+                  <span class="price-name">Refleksologia stóp 45 min</span>
                 </div>
                 <span class="price-val">130 zł</span>
               </li>
@@ -842,7 +1593,7 @@
             </div>
           </article>
 
-          <!-- Kategoria 2: Kosmetyka pielęgnacyjna twarzy -->
+          <!-- Kategoria 2: Kosmetyka pielęgnacyjna twarzy i Rytuały Thalgo -->
           <article class="price-category" data-category="twarz">
             <div class="price-cat-header">
               <div class="price-cat-thumb">
@@ -859,13 +1610,13 @@
             <ul class="price-list">
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Masaż twarzy (twarz, szyja, dekolt)</span>
+                  <span class="price-name">Masaż twarzy 30 min</span>
                 </div>
-                <span class="price-val">90 zł</span>
+                <span class="price-val">100 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Endermologia twarzy</span>
+                  <span class="price-name">Endermologia twarzy 30 min</span>
                 </div>
                 <span class="price-val">100 zł</span>
               </li>
@@ -874,98 +1625,109 @@
                   <span class="price-name">Zabieg ekspresowy</span>
                   <span class="price-detail">Peeling + maska</span>
                 </div>
-                <span class="price-val">120 zł</span>
+                <span class="price-val">125 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Zabiegi pielęgnacyjne Purles i Rytuały Thalgo</span>
-                  <span class="price-detail">Peeling/kawitacja + masaż + ampułka + maska + krem; m.in. Illuminating Radiance, Cold Cream Marine, Absolute Hydration, Beauty Hydration, Pureté Marine</span>
+                  <span class="price-name">Zabieg pielęgnacyjny twarz, szyja, dekolt</span>
+                  <span class="price-detail">Peeling + masaż + ampułka + maska + krem</span>
                 </div>
-                <span class="price-val">180 zł</span>
+                <span class="price-val">200 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Zabieg regeneracyjno-odmładzający Purles z czynnikami wzrostu EGF</span>
-                  <span class="price-detail">Z mezoterapią bezigłową: 210 zł • Z mezoterapią mikroigłową: 230 zł</span>
+                  <span class="price-name">Zabieg regeneracyjno odmładzający z czynnikiem wzrostu EGF Purles</span>
                 </div>
-                <span class="price-val">210 zł / 230 zł</span>
+                <span class="price-val">215 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Zabieg liftingujący z maską gipsową</span>
-                  <span class="price-detail">Peeling + ampułka + masaż + maska hydrożelowa i gipsowa + krem</span>
+                  <span class="price-name">Zabieg regeneracyjno odmładzający z czynnikiem wzrostu EGF z mezoterapią mikroigłową</span>
+                </div>
+                <span class="price-val">230 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Zabieg liftingujący z maską gipsową Purles</span>
                 </div>
                 <span class="price-val">230 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
                   <span class="price-name">Zabieg z zastosowaniem kwasów Purles</span>
-                  <span class="price-detail">Kwasy + masaż + ampułka + maska, dobrane indywidualnie do potrzeb skóry</span>
                 </div>
                 <span class="price-val">200 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Zabieg na twarz z endermologią</span>
-                  <span class="price-detail">Peeling kawitacyjny + endermologia + ampułka + maska + krem</span>
-                </div>
-                <span class="price-val">200 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Mezoterapia bezigłowa</span>
-                  <span class="price-detail">Peeling + mezoterapia na dobranym koktajlu + masaż + maska + krem</span>
-                </div>
-                <span class="price-val">200 zł</span>
-              </li>
-              <li class="price-row">
-                <div class="price-info">
-                  <span class="price-name">Mezoterapia mikroigłowa i nanoigłowa – Dermapen</span>
-                  <span class="price-detail">Peeling + mezoterapia na dobranym koktajlu + masaż + maska + krem</span>
+                  <span class="price-name">Zabieg bankietowy Glass&amp;Glow</span>
                 </div>
                 <span class="price-val">220 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Mezoterapia igłowa – MesoGun (twarz, szyja, dekolt)</span>
-                  <span class="price-detail">Kwas hialuronowy, witamina C lub koktajle liftingujące + maska (wybrana partia ciała: 200 zł)</span>
+                  <span class="price-name">Zabieg na twarz z endermologią</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Mezoterapia mikroigłowa i nanoigłowa</span>
+                  <span class="price-detail">Peeling + masaż + indywidualnie dobrana ampułka + maska</span>
+                </div>
+                <span class="price-val">220 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Mezoterapia igłowa</span>
+                  <span class="price-detail">Indywidualnie dobranymi koktajlami</span>
                 </div>
                 <span class="price-val">260 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Mezoterapia igłowa skóry głowy</span>
-                  <span class="price-detail">Terapia wzmacniająca na porost i przeciw wypadaniu włosów</span>
+                  <span class="price-name">Presoterapia okolicy oczu</span>
                 </div>
-                <span class="price-val">180 zł</span>
+                <span class="price-val">60 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">BB Glow MesoWhite</span>
-                  <span class="price-detail">Zabieg rozświetlający, korygujący przebarwienia i cienie pod oczami</span>
+                  <span class="price-name">Zabieg bb glow - rozświetlający, niwelujący przebarwienia</span>
                 </div>
                 <span class="price-val">220 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
                   <span class="price-name">Oczyszczanie wodorowe</span>
-                  <span class="price-detail">Peeling kawitacyjny + 3-etapowe oczyszczanie wodorowe + infuzja tlenowa / sonoforeza + maska</span>
+                  <span class="price-detail">Peeling + oczyszczanie + ampułka + masaż + maska</span>
                 </div>
                 <span class="price-val">210 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
-                  <span class="price-name">Algi Thalgo na twarz</span>
-                  <span class="price-detail">Zabieg z maską ze 100% mikronizowanej algi</span>
+                  <span class="price-name">Algi thalgo</span>
+                  <span class="price-detail">Zabieg z maską ze 100% mikronizowanych alg</span>
                 </div>
                 <span class="price-val">210 zł</span>
               </li>
               <li class="price-row">
                 <div class="price-info">
                   <span class="price-name">Osocze bogatopłytkowe</span>
-                  <span class="price-detail">Zaawansowana regeneracja i rewitalizacja twarzy</span>
                 </div>
                 <span class="price-val">700 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Mezoterapia igłowa skóry głowy</span>
+                  <span class="price-detail">Terapia na wypadajace włosy</span>
+                </div>
+                <span class="price-val">180 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Młodzieżowe oczyszczanie wodorowe</span>
+                </div>
+                <span class="price-val">150 zł</span>
               </li>
             </ul>
           </article>
@@ -985,13 +1747,54 @@
               </div>
             </div>
             <ul class="price-list">
-              <li class="price-row"><div class="price-info"><span class="price-name">Manicure</span></div><span class="price-val">100 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Manicure japoński</span></div><span class="price-val">100 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Zabieg parafinowy dłoni</span></div><span class="price-val">50 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pedicure hybrydowy</span></div><span class="price-val">100 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pedicure SPA</span></div><span class="price-val">100 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pedicure z malowaniem</span></div><span class="price-val">120 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pedicure z hybrydą</span></div><span class="price-val">180 zł</span></li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Manicure</span>
+                </div>
+                <span class="price-val">100 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Manicure z malowaniem</span>
+                </div>
+                <span class="price-val">110 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Manicure japoński</span>
+                </div>
+                <span class="price-val">110 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Zabieg parafinowy dłoni</span>
+                </div>
+                <span class="price-val">50 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Małowanie lakierem hybrydowym - stopy</span>
+                </div>
+                <span class="price-val">100 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pedicure spa</span>
+                </div>
+                <span class="price-val">120 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pedicure z malowaniem</span>
+                </div>
+                <span class="price-val">130 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pedicure z hybrydą</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
             </ul>
           </article>
 
@@ -1010,21 +1813,71 @@
               </div>
             </div>
             <ul class="price-list">
-              <li class="price-row"><div class="price-info"><span class="price-name">Regulacja brwi</span></div><span class="price-val">20 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Henna brwi z regulacją</span></div><span class="price-val">50 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Henna rzęs</span></div><span class="price-val">40 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Henna brwi i rzęs + regulacja</span></div><span class="price-val">60 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Farbka na brwi z regulacją</span></div><span class="price-val">50 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Henna pudrowa brwi z geometrią</span></div><span class="price-val">90 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Laminacja rzęs + koloryzacja</span></div><span class="price-val">120 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Laminacja brwi + koloryzacja</span></div><span class="price-val">120 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Laminacja brwi i rzęs + koloryzacja</span></div><span class="price-val">220 zł</span></li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Regulacja brwi</span>
+                </div>
+                <span class="price-val">25 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Henna brwi + regulacja</span>
+                </div>
+                <span class="price-val">55 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Henna rzęs</span>
+                </div>
+                <span class="price-val">45 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Henna brwi i rzęs + regulacja</span>
+                </div>
+                <span class="price-val">65 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Farbka na brwi + regulacja</span>
+                </div>
+                <span class="price-val">55 zł</span>
+              </li>
               <li class="price-row">
                 <div class="price-info">
                   <span class="price-name">Przedłużanie rzęs metodą 1:1</span>
-                  <span class="price-detail">Uzupełnienie po 3 tygodniach: 110 zł</span>
                 </div>
                 <span class="price-val">150 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Uzupełnienie rzęs po 3 tygodniach</span>
+                </div>
+                <span class="price-val">115 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Laminacja rzęs + farbka</span>
+                </div>
+                <span class="price-val">120 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Henna pudrowa brwi z geometrią</span>
+                </div>
+                <span class="price-val">95 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Laminacja brwi + farbka</span>
+                </div>
+                <span class="price-val">120 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Laminacja brwi i rzęs + farbka</span>
+                </div>
+                <span class="price-val">220 zł</span>
               </li>
             </ul>
           </article>
@@ -1044,16 +1897,46 @@
               </div>
             </div>
             <ul class="price-list">
-              <li class="price-row"><div class="price-info"><span class="price-name">Brwi metodą Microblading</span><span class="price-detail">Precyzyjna pigmentacja odwzorowująca naturalne włoski</span></div><span class="price-val">700 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Brwi metodą Ombre / pudrową</span></div><span class="price-val">700 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Kreska górna</span></div><span class="price-val">400 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Kreska dolna</span></div><span class="price-val">200 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Oko – kreska górna + dolna</span></div><span class="price-val">600 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Usta</span></div><span class="price-val">700 zł</span></li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Brwi metodą microblading</span>
+                </div>
+                <span class="price-val">700 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Brwi metodą ombre/pudrową</span>
+                </div>
+                <span class="price-val">700 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Oczy - kreska górna</span>
+                </div>
+                <span class="price-val">400 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Oczy - kreska dolna</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Oczy - kreska górna i dolna</span>
+                </div>
+                <span class="price-val">500 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Usta</span>
+                </div>
+                <span class="price-val">700 zł</span>
+              </li>
             </ul>
           </article>
 
-          <!-- Kategoria 6: Depilacja laserowa -->
+          <!-- Kategoria 6: Depilacja laserowa – LightSheer DESIRE (Lumenis) -->
           <article class="price-category" data-category="laser">
             <div class="price-cat-header">
               <div class="price-cat-thumb">
@@ -1068,19 +1951,114 @@
               </div>
             </div>
             <ul class="price-list">
-              <li class="price-row"><div class="price-info"><span class="price-name">Wąsik</span></div><span class="price-val">100 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pachy</span></div><span class="price-val">150 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Linia bikini</span></div><span class="price-val">150 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Bikini głębokie</span></div><span class="price-val">200 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Broda (kobiety / mężczyźni)</span></div><span class="price-val">150 zł / 250 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Szyja</span></div><span class="price-val">200 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Ramiona</span></div><span class="price-val">200 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Przedramiona</span></div><span class="price-val">200 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Łydki</span></div><span class="price-val">250 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Uda</span></div><span class="price-val">250 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pośladki</span></div><span class="price-val">250 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Plecy</span></div><span class="price-val">350 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Całe nogi</span></div><span class="price-val">400 zł</span></li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pachy</span>
+                </div>
+                <span class="price-val">150 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Linia bikini</span>
+                </div>
+                <span class="price-val">150 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Bikini głębokie</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Wąsik</span>
+                </div>
+                <span class="price-val">100 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Broda</span>
+                </div>
+                <span class="price-val">150 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Szyja</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Łydki</span>
+                </div>
+                <span class="price-val">250 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Uda</span>
+                </div>
+                <span class="price-val">250 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Całe nogi</span>
+                </div>
+                <span class="price-val">400 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Plecy</span>
+                </div>
+                <span class="price-val">350 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Klatka piersiowa</span>
+                </div>
+                <span class="price-val">250 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Brzuch</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Ramiona</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Przedramiona</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pośladki</span>
+                </div>
+                <span class="price-val">250 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pachy + bikini głębokie</span>
+                </div>
+                <span class="price-val">300 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Wąsik + broda</span>
+                </div>
+                <span class="price-val">200 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Całe nogi + bikini głębokie + pachy</span>
+                </div>
+                <span class="price-val">600 zł</span>
+              </li>
             </ul>
           </article>
 
@@ -1099,22 +2077,57 @@
               </div>
             </div>
             <ul class="price-list">
-              <li class="price-row"><div class="price-info"><span class="price-name">Wąsik</span></div><span class="price-val">20 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Regulacja brwi woskiem</span></div><span class="price-val">25 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Twarz</span></div><span class="price-val">30 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Pachy</span></div><span class="price-val">70 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Ręce</span></div><span class="price-val">70 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Bikini</span></div><span class="price-val">70–150 zł</span></li>
-              <li class="price-row"><div class="price-info"><span class="price-name">Nogi</span></div><span class="price-val">70–150 zł</span></li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Pachy</span>
+                </div>
+                <span class="price-val">70 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Bikini</span>
+                </div>
+                <span class="price-val">70–150 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Nogi</span>
+                </div>
+                <span class="price-val">70–150 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Ręce</span>
+                </div>
+                <span class="price-val">70 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Wąsik</span>
+                </div>
+                <span class="price-val">25 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Twarz</span>
+                </div>
+                <span class="price-val">30–55 zł</span>
+              </li>
+              <li class="price-row">
+                <div class="price-info">
+                  <span class="price-name">Regulacja brwi</span>
+                </div>
+                <span class="price-val">25 zł</span>
+              </li>
             </ul>
           </article>
-          <!-- PRICING:HTML:END -->
+        <!-- PRICING:HTML:END -->
         </div>
 
         <p class="pricing-footnote">
           <!-- PRICING:FOOTNOTE:START -->
-          Ceny wg aktualnego cennika gabinetu MASPA (08.2025 / 01.2026). W razie pytań o pakiety łączone zapraszamy do kontaktu: <a href="tel:+48511768410"><strong>511 768 410</strong></a>.
-          <!-- PRICING:FOOTNOTE:END -->
+          Ceny wg aktualnego cennika gabinetu MASPA (12.2026). W razie pytań o pakiety łączone zapraszamy do kontaktu: <a href="tel:+48511768410"><strong>511 768 410</strong></a>.
+        <!-- PRICING:FOOTNOTE:END -->
         </p>
       </div>
     </section>
@@ -1152,8 +2165,18 @@
             <!-- PRICING:COUPLES:START -->
             <article class="couple-card">
               <div>
+                <h3>Od stóp do głów</h3>
+                <p>Masaż stóp, ciała i głowy</p>
+              </div>
+              <div>
+                <div class="couple-price">370 zł <span class="couple-per">/ 2 os.</span></div>
+              </div>
+            </article>
+
+            <article class="couple-card">
+              <div>
                 <h3>Relaks</h3>
-                <p>Relaksujący masaż pleców na ciepłym aromatycznym olejku + odprężający masaż twarzy.</p>
+                <p>Relaksujący masaz pleców + masaż twarzy</p>
               </div>
               <div>
                 <div class="couple-price">350 zł <span class="couple-per">/ 2 os.</span></div>
@@ -1162,35 +2185,25 @@
 
             <article class="couple-card">
               <div>
-                <h3>Kompleks</h3>
-                <p>Peeling całego ciała + relaksujący masaż ciała + odżywcza maska na ciało.</p>
+                <h3>Day SPA</h3>
+                <p>Masaż ciała na peelingu + zabieg na twarz</p>
               </div>
               <div>
-                <div class="couple-price">370 zł <span class="couple-per">/ 2 os.</span></div>
-              </div>
-            </article>
-
-            <article class="couple-card">
-              <div>
-                <h3>Od stóp do głów</h3>
-                <p>Odprężający masaż stóp + masaż całego ciała + kojący masaż głowy.</p>
-              </div>
-              <div>
-                <div class="couple-price">370 zł <span class="couple-per">/ 2 os.</span></div>
+                <div class="couple-price">640 zł <span class="couple-per">/ 2 os.</span></div>
               </div>
             </article>
 
             <article class="couple-card couple-card--featured">
               <div>
                 <span class="voucher-badge" style="background: rgba(190,143,0,0.22); color: #D4A92A; margin-bottom: 0.6rem;">Najpełniejszy rytuał</span>
-                <h3>Day SPA</h3>
-                <p>Masaż ciała na peelingu + godzinny pielęgnacyjny zabieg na twarz (peeling, masaż, ampułka, maska).</p>
+                <h3>LUX day SPA</h3>
+                <p>Zabieg na twarz + owocowe spa ciała</p>
               </div>
               <div>
-                <div class="couple-price">640 zł <span class="couple-per">/ 2 os.</span></div>
+                <div class="couple-price">750 zł <span class="couple-per">/ 2 os.</span></div>
               </div>
             </article>
-            <!-- PRICING:COUPLES:END -->
+          <!-- PRICING:COUPLES:END -->
           </div>
         </div>
 

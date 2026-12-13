@@ -1,0 +1,129 @@
+{
+  "categories": [
+    {
+      "slug": "masaz",
+      "title": "Masaż i zabiegi na ciało",
+      "llmsTitle": "Masaż i zabiegi na ciało",
+      "desc": "Masaże lecznicze, relaksacyjne i sportowe (z konsultacją fizjoterapeuty) oraz zabiegi SPA i modelujące sylwetkę.",
+      "imageWebp": "assets/img/01-masaz-cialo-2.webp",
+      "imageJpg": "assets/img/01-masaz-cialo-2.jpg",
+      "imageAlt": "Masaż i zabiegi SPA na ciało w MASPA Gliwice",
+      "imageWidth": 1376,
+      "imageHeight": 768,
+      "aliases": [
+        "masaz i zabiegi na cialo",
+        "masaz i cialo",
+        "masaz"
+      ],
+      "notesHtml": "<div class=\"treatment-notes\">\n              <details class=\"faq-item\">\n                <summary>Więcej o zabiegach: Velashape, Arosha i Pressoterapia</summary>\n                <div class=\"faq-body\">\n                  <p><strong>Velashape:</strong> łączy podczerwień, światło niebieskie i zielone, bipolarną falę radiową (RF), masaż próżniowy oraz lipokawitację ultradźwiękową 40 kHz. Zalecana seria: 6 zabiegów.</p>\n                  <p><strong>Arosha:</strong> suchy peeling całego ciała szczotką Arosha, dobór ampułek i bawełnianych bandaży nasączonych składnikami aktywnymi (nogi, pośladki, brzuch, talia, ramiona, piersi) oraz kończący masaż limfatyczny.</p>\n                  <p><strong>Pressoterapia:</strong> świetnie uzupełnia zabiegi Arosha, endermologię oraz Thalgo Slimming Shape &amp; Correct.</p>\n                </div>\n              </details>\n            </div>",
+      "llmsNote": "**Przeciwwskazania do pressoterapii:** choroby serca, niewydolność układu krążenia, choroby hematologiczne i skłonność do krwotoków, rozrusznik serca i metalowe protezy, epilepsja i zaburzenia psychosomatyczne, aktywne infekcje w obszarze zabiegowym, choroby nowotworowe i endokrynologiczne, niewydolność oddechowa, wątroby lub nerek."
+    },
+    {
+      "slug": "twarz",
+      "title": "Kosmetyka pielęgnacyjna twarzy i Rytuały Thalgo",
+      "llmsTitle": "Kosmetyka pielęgnacyjna twarzy i Rytuały Thalgo",
+      "desc": "Zabiegi dobrane indywidualnie do typu cery: Purles, francuskie rytuały morskie Thalgo, oczyszczanie wodorowe i mezoterapia.",
+      "imageWebp": "assets/img/04-kosmetyka-twarzy-2.webp",
+      "imageJpg": "assets/img/04-kosmetyka-twarzy-2.jpg",
+      "imageAlt": "Kosmetyka pielęgnacyjna twarzy i rytuały Thalgo w MASPA Gliwice",
+      "imageWidth": 1376,
+      "imageHeight": 768,
+      "aliases": [
+        "kosmetyka pielegnacyjna",
+        "kosmetyka pielegnacyjna twarzy",
+        "kosmetyka pielegnacyjna twarzy i rytualy thalgo",
+        "kosmetyka twarzy",
+        "twarz"
+      ]
+    },
+    {
+      "slug": "dlonie-stopy",
+      "title": "Pielęgnacja dłoni i stóp",
+      "llmsTitle": "Pielęgnacja dłoni i stóp",
+      "desc": "Manicure klasyczny i japoński, odżywcze zabiegi parafinowe oraz pedicure SPA i hybrydowy.",
+      "imageWebp": "assets/img/03-dlonie-stopy-1.webp",
+      "imageJpg": "assets/img/03-dlonie-stopy-1.jpg",
+      "imageAlt": "Manicure, pedicure SPA i pielęgnacja dłoni w MASPA Gliwice",
+      "imageWidth": 1376,
+      "imageHeight": 768,
+      "aliases": [
+        "pielegnacja dloni i stop",
+        "dlonie i stopy",
+        "dlonie-stopy"
+      ]
+    },
+    {
+      "slug": "rzesy-brwi",
+      "title": "Stylizacja rzęs i brwi",
+      "llmsTitle": "Stylizacja rzęs i brwi",
+      "desc": "Indywidualna architektura brwi, henna pudrowa, laminacja oraz przedłużanie rzęs metodą 1:1.",
+      "imageWebp": "assets/img/05-rzesy-brwi-1.webp",
+      "imageJpg": "assets/img/05-rzesy-brwi-1.jpg",
+      "imageAlt": "Stylizacja brwi, henna pudrowa i przedłużanie rzęs w MASPA Gliwice",
+      "imageWidth": 1625,
+      "imageHeight": 1080,
+      "aliases": [
+        "stylizacja rzes i brwi",
+        "rzesy i brwi",
+        "rzesy-brwi"
+      ]
+    },
+    {
+      "slug": "permanentny",
+      "title": "Makijaż permanentny",
+      "llmsTitle": "Makijaż permanentny",
+      "desc": "Naturalna pigmentacja brwi (microblading / ombre), kresek na powiekach oraz ust.",
+      "imageWebp": "assets/img/06-makijaz-permanentny-1.webp",
+      "imageJpg": "assets/img/06-makijaz-permanentny-1.jpg",
+      "imageAlt": "Makijaż permanentny brwi, powiek i ust w MASPA Gliwice",
+      "imageWidth": 1625,
+      "imageHeight": 1080,
+      "aliases": [
+        "makijaz permanentny",
+        "permanentny"
+      ]
+    },
+    {
+      "slug": "laser",
+      "title": "Depilacja laserowa – LightSheer DESIRE (Lumenis)",
+      "llmsTitle": "Depilacja laserowa (LightSheer DESIRE, Lumenis)",
+      "desc": "Skuteczne, trwałe usuwanie owłosienia certyfikowanym laserem diodowym dla kobiet i mężczyzn.",
+      "imageWebp": "assets/img/07-depilacja-laserowa-1.webp",
+      "imageJpg": "assets/img/07-depilacja-laserowa-1.jpg",
+      "imageAlt": "Depilacja laserowa LightSheer DESIRE w MASPA Gliwice",
+      "imageWidth": 719,
+      "imageHeight": 1080,
+      "aliases": [
+        "depilacja laserowa",
+        "depilacja laserowa lightsheer desire",
+        "laser"
+      ]
+    },
+    {
+      "slug": "wosk",
+      "title": "Depilacja woskiem",
+      "llmsTitle": "Depilacja woskiem",
+      "desc": "Delikatna depilacja woskiem wybranych partii ciała i twarzy.",
+      "imageWebp": "assets/img/08-depilacja-woskiem-1.webp",
+      "imageJpg": "assets/img/08-depilacja-woskiem-1.jpg",
+      "imageAlt": "Depilacja woskiem w gabinecie MASPA Gliwice",
+      "imageWidth": 1625,
+      "imageHeight": 1080,
+      "aliases": [
+        "depilacja woskiem",
+        "wosk"
+      ]
+    }
+  ],
+  "couplesCategory": {
+    "slug": "dla-dwojga",
+    "title": "SPA dla dwojga",
+    "llmsTitle": "SPA dla dwojga (ceny za 2 osoby)",
+    "aliases": [
+      "spa dla dwojga",
+      "zabieg dla dwojga",
+      "dla dwojga",
+      "dla-dwojga"
+    ]
+  }
+}

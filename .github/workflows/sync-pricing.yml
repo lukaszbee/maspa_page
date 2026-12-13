@@ -1,0 +1,81 @@
+name: Synchronizacja cennika z Google Sheets
+
+on:
+  push:
+    branches:
+      - 'cennik/**'
+      - 'feat/*cennik*'
+  workflow_dispatch:
+    inputs:
+      sheet_name:
+        description: 'Nazwa zakładki w Google Sheets (domyślnie: Twoje)'
+        required: false
+        default: 'Twoje'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-pricing-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sync-pricing:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sprawdzenie wymaganych sekretów
+        env:
+          SHEETS_WEBAPP_URL: ${{ secrets.SHEETS_WEBAPP_URL }}
+          SHEETS_WEBAPP_TOKEN: ${{ secrets.SHEETS_WEBAPP_TOKEN }}
+        run: |
+          if [ -z "$SHEETS_WEBAPP_URL" ] || [ -z "$SHEETS_WEBAPP_TOKEN" ]; then
+            echo "::error::Brak sekretów SHEETS_WEBAPP_URL lub SHEETS_WEBAPP_TOKEN w Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+
+      - name: Pobierz cennik z Google Sheets i zaktualizuj pliki statyczne
+        env:
+          SHEETS_WEBAPP_URL: ${{ secrets.SHEETS_WEBAPP_URL }}
+          SHEETS_WEBAPP_TOKEN: ${{ secrets.SHEETS_WEBAPP_TOKEN }}
+          GOOGLE_SHEET_NAME: ${{ github.event.inputs.sheet_name || vars.GOOGLE_SHEET_NAME || 'Twoje' }}
+        run: node scripts/sync-pricing.mjs
+
+      - name: Testy jednostkowe i walidacja JSON-LD / HTML
+        run: node --test scripts/sync-pricing.test.mjs
+
+      - name: Commit zaktualizowanego cennika na branch
+        run: |
+          if [ -z "$(git status --porcelain index.html llms-full.txt llms.txt)" ]; then
+            echo "Brak zmian w cenniku — pomijam commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html llms-full.txt llms.txt
+          git commit -m "chore(cennik): aktualizacja z Google Sheets [skip ci]"
+          git push origin HEAD:${{ github.ref_name }}
+
+      - name: Udostępnij paczkę podglądu (site-preview)
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview-${{ github.ref_name }}
+          path: |
+            index.html
+            assets/
+            llms.txt
+            llms-full.txt
+            robots.txt
+            sitemap.xml
+          retention-days: 14

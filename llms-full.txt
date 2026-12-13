@@ -20,6 +20,7 @@ Ceny wg aktualnego cennika (08.2025 / 01.2026), waluta: PLN (zł).
 - **Marki kosmetyczne:** Thalgo, Purles, Arosha, Salco au Naturel, Snailmed, RevitaLash, Mayamy.
 - **Zaangażowanie lokalne:** masaże regeneracyjne w Śródmieściu Gliwic w ramach Budżetu Obywatelskiego (2026).
 
+<!-- PRICING:LLMS-FULL:START -->
 ## 3. Pełny cennik usług
 
 ### Masaż i zabiegi na ciało
@@ -109,6 +110,7 @@ Ceny wg aktualnego cennika (08.2025 / 01.2026), waluta: PLN (zł).
 ### Depilacja woskiem
 - Wąsik: 20 zł | Regulacja brwi: 25 zł | Twarz: 30 zł
 - Pachy: 70 zł | Ręce: 70 zł | Bikini: 70–150 zł | Nogi: 70–150 zł
+<!-- PRICING:LLMS-FULL:END -->
 
 ## 4. Sklep gabinetowy
 - **Bony upominkowe:** na dowolną kwotę lub zabieg.
